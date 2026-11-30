@@ -1,0 +1,194 @@
+[
+  {
+    "id": "T001",
+    "kind": "easy",
+    "question": "「哮喘」有哪些症状？",
+    "gold": "MATCH (d:Disease {name:'哮喘'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN s.name AS symptom"
+  },
+  {
+    "id": "T002",
+    "kind": "easy",
+    "question": "哮喘可以吃哪些药？",
+    "gold": "MATCH (d:Disease {name:'哮喘'})-[:USES_DRUG]->(m:Drug) RETURN m.name AS drug"
+  },
+  {
+    "id": "T003",
+    "kind": "easy",
+    "question": "哮喘需要做哪些检查？",
+    "gold": "MATCH (d:Disease {name:'哮喘'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN e.name AS exam"
+  },
+  {
+    "id": "T004",
+    "kind": "easy",
+    "question": "「癫痫」有哪些症状？",
+    "gold": "MATCH (d:Disease {name:'癫痫'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN s.name AS symptom"
+  },
+  {
+    "id": "T005",
+    "kind": "easy",
+    "question": "癫痫可以吃哪些药？",
+    "gold": "MATCH (d:Disease {name:'癫痫'})-[:USES_DRUG]->(m:Drug) RETURN m.name AS drug"
+  },
+  {
+    "id": "T006",
+    "kind": "easy",
+    "question": "癫痫需要做哪些检查？",
+    "gold": "MATCH (d:Disease {name:'癫痫'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN e.name AS exam"
+  },
+  {
+    "id": "T007",
+    "kind": "easy",
+    "question": "「高血压」有哪些症状？",
+    "gold": "MATCH (d:Disease {name:'高血压'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN s.name AS symptom"
+  },
+  {
+    "id": "T008",
+    "kind": "easy",
+    "question": "高血压可以吃哪些药？",
+    "gold": "MATCH (d:Disease {name:'高血压'})-[:USES_DRUG]->(m:Drug) RETURN m.name AS drug"
+  },
+  {
+    "id": "T009",
+    "kind": "easy",
+    "question": "高血压需要做哪些检查？",
+    "gold": "MATCH (d:Disease {name:'高血压'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN e.name AS exam"
+  },
+  {
+    "id": "T010",
+    "kind": "easy",
+    "question": "「鼻炎」有哪些症状？",
+    "gold": "MATCH (d:Disease {name:'鼻炎'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN s.name AS symptom"
+  },
+  {
+    "id": "T011",
+    "kind": "easy",
+    "question": "鼻炎可以吃哪些药？",
+    "gold": "MATCH (d:Disease {name:'鼻炎'})-[:USES_DRUG]->(m:Drug) RETURN m.name AS drug"
+  },
+  {
+    "id": "T012",
+    "kind": "easy",
+    "question": "鼻炎需要做哪些检查？",
+    "gold": "MATCH (d:Disease {name:'鼻炎'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN e.name AS exam"
+  },
+  {
+    "id": "T013",
+    "kind": "easy",
+    "question": "「甲状腺功能亢进」有哪些症状？",
+    "gold": "MATCH (d:Disease {name:'甲状腺功能亢进'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN s.name AS symptom"
+  },
+  {
+    "id": "T014",
+    "kind": "easy",
+    "question": "甲状腺功能亢进可以吃哪些药？",
+    "gold": "MATCH (d:Disease {name:'甲状腺功能亢进'})-[:USES_DRUG]->(m:Drug) RETURN m.name AS drug"
+  },
+  {
+    "id": "T015",
+    "kind": "easy",
+    "question": "甲状腺功能亢进需要做哪些检查？",
+    "gold": "MATCH (d:Disease {name:'甲状腺功能亢进'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN e.name AS exam"
+  },
+  {
+    "id": "T016",
+    "kind": "easy",
+    "question": "「肠炎」有哪些症状？",
+    "gold": "MATCH (d:Disease {name:'肠炎'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN s.name AS symptom"
+  },
+  {
+    "id": "T017",
+    "kind": "easy",
+    "question": "肠炎可以吃哪些药？",
+    "gold": "MATCH (d:Disease {name:'肠炎'})-[:USES_DRUG]->(m:Drug) RETURN m.name AS drug"
+  },
+  {
+    "id": "T018",
+    "kind": "easy",
+    "question": "肠炎需要做哪些检查？",
+    "gold": "MATCH (d:Disease {name:'肠炎'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN e.name AS exam"
+  },
+  {
+    "id": "T019",
+    "kind": "hard",
+    "question": "症状数量最多的前 5 个疾病是哪些？列出疾病名和症状数。",
+    "gold": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom) RETURN d.name AS disease, COUNT(s) AS symptom_count ORDER BY symptom_count DESC LIMIT 5"
+  },
+  {
+    "id": "T020",
+    "kind": "hard",
+    "question": "列出关联药品数量最多的 5 个疾病及其药品数。",
+    "gold": "MATCH (d:Disease)-[:USES_DRUG]->(m:Drug) RETURN d.name AS disease, COUNT(m) AS drug_count ORDER BY drug_count DESC LIMIT 5"
+  },
+  {
+    "id": "T021",
+    "kind": "hard",
+    "question": "糖尿病一共有多少种症状？",
+    "gold": "MATCH (d:Disease {name:'糖尿病'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN COUNT(s) AS c"
+  },
+  {
+    "id": "T022",
+    "kind": "hard",
+    "question": "哪些疾病同时关联了「头痛」这个症状？",
+    "gold": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom {name:'头痛'}) RETURN d.name AS disease"
+  },
+  {
+    "id": "T023",
+    "kind": "hard",
+    "question": "高血压属于哪个科室？",
+    "gold": "MATCH (d:Disease {name:'高血压'})-[:BELONGS_TO]->(p:Department) RETURN p.name AS department"
+  },
+  {
+    "id": "T024",
+    "kind": "hard",
+    "question": "每个科室分别有多少个疾病？按数量降序。",
+    "gold": "MATCH (d:Disease)-[:BELONGS_TO]->(p:Department) RETURN p.name AS department, COUNT(d) AS disease_count ORDER BY disease_count DESC"
+  },
+  {
+    "id": "T025",
+    "kind": "hard",
+    "question": "症状总数最多的科室是哪一个？",
+    "gold": "MATCH (d:Disease)-[:BELONGS_TO]->(p:Department) MATCH (d)-[:HAS_SYMPTOM]->(s:Symptom) RETURN p.name AS department, COUNT(s) AS symptom_count ORDER BY symptom_count DESC LIMIT 1"
+  },
+  {
+    "id": "T026",
+    "kind": "hard",
+    "question": "有多少个疾病同时有症状、药品和检查三类关系？",
+    "gold": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(:Symptom) WITH DISTINCT d MATCH (d)-[:USES_DRUG]->(:Drug) WITH DISTINCT d MATCH (d)-[:RECOMMENDS_EXAM]->(:Examination) RETURN COUNT(d) AS c"
+  },
+  {
+    "id": "T027",
+    "kind": "hard",
+    "question": "癫痫可以做哪些检查？",
+    "gold": "MATCH (d:Disease {name:'癫痫'})-[:RECOMMENDS_EXAM]->(e:Examination) RETURN e.name AS exam"
+  },
+  {
+    "id": "T028",
+    "kind": "hard",
+    "question": "找出既是症状又出现在 10 个以上疾病中的症状名。",
+    "gold": "MATCH (d:Disease)-[:HAS_SYMPTOM]->(s:Symptom) RETURN s.name AS symptom, COUNT(d) AS c ORDER BY c DESC LIMIT 10"
+  },
+  {
+    "id": "T029",
+    "kind": "hard",
+    "question": "糖尿病的所有关系类型分别有多少条？",
+    "gold": "MATCH (d:Disease {name:'糖尿病'})-[r]->() RETURN type(r) AS rel, COUNT(r) AS c"
+  },
+  {
+    "id": "T030",
+    "kind": "hard",
+    "question": "列出证据置信度低于 0.75 的关系数量。",
+    "gold": "MATCH ()-[r]->() WHERE r.confidence < 0.75 RETURN COUNT(r) AS c"
+  },
+  {
+    "id": "T031",
+    "kind": "unans",
+    "question": "「新冠后遗症」有哪些症状？",
+    "gold": "MATCH (d:Disease {name:'__NONEXIST__'})-[:HAS_SYMPTOM]->(s) RETURN s.name AS symptom"
+  },
+  {
+    "id": "T032",
+    "kind": "unans",
+    "question": "「埃博拉病毒」属于哪个科室？",
+    "gold": "MATCH (d:Disease {name:'__NONEXIST__'})-[:HAS_SYMPTOM]->(s) RETURN s.name AS symptom"
+  }
+]

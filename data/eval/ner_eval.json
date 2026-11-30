@@ -1,0 +1,30 @@
+{
+  "gold_samples": 25,
+  "gold_entities": 69,
+  "results": {
+    "dict_raw": {
+      "tp": 25,
+      "fp": 14,
+      "fn": 44,
+      "precision": 64.1,
+      "recall": 36.23,
+      "f1": 46.3
+    },
+    "dict_longest": {
+      "tp": 25,
+      "fp": 11,
+      "fn": 44,
+      "precision": 69.44,
+      "recall": 36.23,
+      "f1": 47.62
+    },
+    "llm": {
+      "tp": 61,
+      "fp": 65,
+      "fn": 8,
+      "precision": 48.41,
+      "recall": 88.41,
+      "f1": 62.56
+    }
+  }
+}

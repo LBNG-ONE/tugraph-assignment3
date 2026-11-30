@@ -1,0 +1,26 @@
+{
+  "qa_total": 20000,
+  "entities_raw": 104486,
+  "entities_longest": 101157,
+  "entity_types_raw": {
+    "Disease": 55879,
+    "Examination": 10135,
+    "Symptom": 31118,
+    "Drug": 7354
+  },
+  "entity_types_longest": {
+    "Disease": 53212,
+    "Examination": 9664,
+    "Symptom": 31007,
+    "Drug": 7274
+  },
+  "relations_total": 3774,
+  "relation_types": {
+    "BELONGS_TO": 53212,
+    "RECOMMENDS_EXAM": 2288,
+    "HAS_SYMPTOM": 8410,
+    "USES_DRUG": 2023
+  },
+  "unique_heads": 141,
+  "unique_tails": 257
+}

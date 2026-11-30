@@ -1,0 +1,93 @@
+{
+  "_comment": "人工参考标注集（25 条问答）。标注原则：只标注原文明确出现的实体；否定句中的实体不计；口语同义表达归一到规范名。",
+  "samples": [
+    { "qa_id": "Q10917", "gold": [ { "text": "癫痫", "type": "Disease" } ] },
+    { "qa_id": "Q19073", "gold": [ { "text": "膀胱癌", "type": "Disease" } ] },
+    { "qa_id": "Q13790", "gold": [
+      { "text": "扁桃体炎", "type": "Disease" },
+      { "text": "慢严舒柠颗粒", "type": "Drug" },
+      { "text": "阿莫西林", "type": "Drug" },
+      { "text": "板蓝根", "type": "Drug" } ] },
+    { "qa_id": "Q10483", "gold": [
+      { "text": "多发性硬化", "type": "Disease" },
+      { "text": "脱髓鞘", "type": "Disease" } ] },
+    { "qa_id": "Q17521", "gold": [ { "text": "消化不良", "type": "Symptom" } ] },
+    { "qa_id": "Q0114", "gold": [
+      { "text": "纤维瘤", "type": "Disease" },
+      { "text": "痛", "type": "Symptom" } ] },
+    { "qa_id": "Q12489", "gold": [
+      { "text": "高血压", "type": "Disease" },
+      { "text": "血压低", "type": "Symptom" } ] },
+    { "qa_id": "Q18949", "gold": [
+      { "text": "胃癌", "type": "Disease" },
+      { "text": "胃痛", "type": "Symptom" },
+      { "text": "肿瘤", "type": "Disease" },
+      { "text": "大便黑色", "type": "Symptom" } ] },
+    { "qa_id": "Q10705", "gold": [
+      { "text": "帕金森病", "type": "Disease" },
+      { "text": "颤抖", "type": "Symptom" },
+      { "text": "震颤", "type": "Symptom" },
+      { "text": "参苓白术丸", "type": "Drug" },
+      { "text": "谷维素", "type": "Drug" } ] },
+    { "qa_id": "Q14181", "gold": [
+      { "text": "肝囊肿", "type": "Disease" },
+      { "text": "脂肪肝", "type": "Disease" },
+      { "text": "小三阳", "type": "Disease" },
+      { "text": "磁共振", "type": "Examination" } ] },
+    { "qa_id": "Q18828", "gold": [
+      { "text": "口腔溃疡", "type": "Symptom" },
+      { "text": "骨髓增生异常综合症", "type": "Disease" } ] },
+    { "qa_id": "Q18892", "gold": [
+      { "text": "斑块", "type": "Symptom" },
+      { "text": "血管瘤", "type": "Disease" },
+      { "text": "蔓状血管瘤", "type": "Disease" },
+      { "text": "发热", "type": "Symptom" },
+      { "text": "炎症", "type": "Disease" } ] },
+    { "qa_id": "Q12058", "gold": [
+      { "text": "面神经痉挛", "type": "Disease" },
+      { "text": "弥可保", "type": "Drug" },
+      { "text": "植物神经紊乱", "type": "Disease" } ] },
+    { "qa_id": "Q18591", "gold": [
+      { "text": "黄疸", "type": "Symptom" },
+      { "text": "妈咪爱", "type": "Drug" },
+      { "text": "茵栀黄", "type": "Drug" } ] },
+    { "qa_id": "Q9178", "gold": [ { "text": "肿瘤", "type": "Disease" } ] },
+    { "qa_id": "Q12754", "gold": [
+      { "text": "手抖", "type": "Symptom" },
+      { "text": "颈椎病", "type": "Disease" } ] },
+    { "qa_id": "Q5132", "gold": [
+      { "text": "早搏", "type": "Disease" },
+      { "text": "冠心病", "type": "Disease" },
+      { "text": "血府逐瘀丸", "type": "Drug" },
+      { "text": "丹参片", "type": "Drug" } ] },
+    { "qa_id": "Q4621", "gold": [ { "text": "出血", "type": "Symptom" } ] },
+    { "qa_id": "Q14367", "gold": [
+      { "text": "乙型肝炎", "type": "Disease" },
+      { "text": "肝掌", "type": "Symptom" },
+      { "text": "肝硬化", "type": "Disease" },
+      { "text": "护肝颗粒", "type": "Drug" } ] },
+    { "qa_id": "Q6799", "gold": [
+      { "text": "先天性甲状腺减低症", "type": "Disease" },
+      { "text": "溶血", "type": "Disease" } ] },
+    { "qa_id": "Q2512", "gold": [
+      { "text": "手足口病", "type": "Disease" },
+      { "text": "头孢", "type": "Drug" },
+      { "text": "病毒感染", "type": "Disease" },
+      { "text": "血常规", "type": "Examination" } ] },
+    { "qa_id": "Q8812", "gold": [
+      { "text": "乙肝", "type": "Disease" },
+      { "text": "小三阳", "type": "Disease" },
+      { "text": "肝纤维化", "type": "Disease" },
+      { "text": "超声", "type": "Examination" },
+      { "text": "蜘蛛痣", "type": "Symptom" } ] },
+    { "qa_id": "Q11822", "gold": [ { "text": "癫痫", "type": "Disease" } ] },
+    { "qa_id": "Q15364", "gold": [
+      { "text": "恶性肿瘤", "type": "Disease" },
+      { "text": "参苓白术散", "type": "Drug" },
+      { "text": "十全大补丸", "type": "Drug" },
+      { "text": "CT", "type": "Examination" } ] },
+    { "qa_id": "Q3024", "gold": [
+      { "text": "头晕", "type": "Symptom" },
+      { "text": "听神经瘤", "type": "Disease" } ] }
+  ]
+}

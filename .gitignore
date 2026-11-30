@@ -1,0 +1,22 @@
+# ===== 密钥与本地配置（绝不提交）=====
+.env
+.env.local
+*.key
+
+# ===== 大体积中间文件（按 README 说明可重新生成）=====
+data/raw/
+data/clean/qa_clean.csv
+data/kg/entities_raw.csv
+data/kg/entities_longest.csv
+data/kg/entities_llm.csv
+data/kg/entities_llm_gold.csv
+data/kg/relations_rule.csv
+
+# ===== 运行产物 =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
+.DS_Store
+Thumbs.db

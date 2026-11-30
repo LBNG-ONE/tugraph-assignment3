@@ -1,0 +1,33 @@
+{
+  "masked_key": "sk-****************************0a01",
+  "working": {
+    "provider": "deepseek/deepseek-chat",
+    "base_url": "https://api.deepseek.com/v1",
+    "model": "deepseek-chat",
+    "ok": true,
+    "reply": "OK"
+  },
+  "all": [
+    {
+      "provider": "deepseek/deepseek-chat",
+      "base_url": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat",
+      "ok": true,
+      "reply": "OK"
+    },
+    {
+      "provider": "dashscope/qwen-plus",
+      "model": "qwen-plus",
+      "ok": false,
+      "http": 401,
+      "msg": "{\"error\":{\"message\":\"Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"invalid_api_key\"},\"request_id\":\"2e655fb3-3812-96d7-a535-155dbd9fbc29\"}"
+    },
+    {
+      "provider": "dashscope/qwen-turbo",
+      "model": "qwen-turbo",
+      "ok": false,
+      "http": 401,
+      "msg": "{\"error\":{\"message\":\"Incorrect API key provided. For details, see: https://help.aliyun.com/zh/model-studio/error-code#apikey-error\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"invalid_api_key\"},\"request_id\":\"405a129f-b710-9045-aba8-897b1884fd9b\"}"
+    }
+  ]
+}

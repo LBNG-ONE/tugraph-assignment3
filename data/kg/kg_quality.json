@@ -1,0 +1,36 @@
+{
+  "edges": 2410,
+  "nodes": 372,
+  "nodes_by_label": {
+    "Department": 16,
+    "Disease": 130,
+    "Drug": 73,
+    "Examination": 57,
+    "Symptom": 96
+  },
+  "relations_by_type": {
+    "BELONGS_TO": 371,
+    "RECOMMENDS_EXAM": 387,
+    "USES_DRUG": 374,
+    "HAS_SYMPTOM": 1278
+  },
+  "dims": {
+    "S_structural": 1.0,
+    "C_evidence": 1.0,
+    "N_normalized": 1.0,
+    "R_relation_valid": 0.8041,
+    "T_traceable": 1.0,
+    "V_coverage": 1.0
+  },
+  "weights": {
+    "S": 0.15,
+    "C": 0.15,
+    "N": 0.2,
+    "R": 0.25,
+    "T": 0.15,
+    "V": 0.1
+  },
+  "Q_score": 0.951,
+  "corpus_diseases": 130,
+  "graph_diseases": 130
+}

@@ -1,0 +1,11 @@
+{
+  "sample_size": 25,
+  "errors": 0,
+  "entities": 127,
+  "llm_calls": 25,
+  "prompt_tokens": 6999,
+  "completion_tokens": 1523,
+  "elapsed_sec": 4.1,
+  "model": "deepseek-chat",
+  "provider": "deepseek"
+}

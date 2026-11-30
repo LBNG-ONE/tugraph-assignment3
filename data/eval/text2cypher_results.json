@@ -1,0 +1,57 @@
+{
+  "configs": {
+    "baseline_rule": {
+      "desc": "无 LLM：词典匹配 + 触发词模板",
+      "exec_accuracy": 62.5,
+      "correct": 20,
+      "total": 32,
+      "by_kind": {
+        "easy": 100.0,
+        "hard": 16.67,
+        "unans": 0.0
+      }
+    },
+    "llm_no_schema": {
+      "desc": "LLM 直接生成（不提供 Schema，不重试）",
+      "exec_accuracy": 37.5,
+      "correct": 12,
+      "total": 32,
+      "by_kind": {
+        "easy": 33.33,
+        "hard": 41.67,
+        "unans": 50.0
+      }
+    },
+    "llm_schema_no_retry": {
+      "desc": "LLM + Schema 感知（不重试）",
+      "exec_accuracy": 90.62,
+      "correct": 29,
+      "total": 32,
+      "by_kind": {
+        "easy": 100.0,
+        "hard": 75.0,
+        "unans": 100.0
+      }
+    },
+    "llm_schema_retry": {
+      "desc": "LLM + Schema 感知 + 只读校验 + 错误重试（本文方法）",
+      "exec_accuracy": 93.75,
+      "correct": 30,
+      "total": 32,
+      "by_kind": {
+        "easy": 100.0,
+        "hard": 83.33,
+        "unans": 100.0
+      }
+    }
+  },
+  "llm": {
+    "provider": "deepseek",
+    "model": "deepseek-chat",
+    "calls": 97,
+    "prompt_tokens": 27847,
+    "completion_tokens": 3417
+  },
+  "testset_size": 32,
+  "elapsed_sec": 74.3
+}
